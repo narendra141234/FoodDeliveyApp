@@ -1,0 +1,26 @@
+package com.bvnfoods.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Table(name="restaurants")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class Restaurant {
+	
+	private long restaurantId;
+	
+	private String restaurantName;
+	
+	private String phoneNum;
+	
+	private double rating;
+	
+	
+
+}
