@@ -1,0 +1,5 @@
+package com.bvnfoods.model;
+
+public class DeliveryAssignment {
+
+}
